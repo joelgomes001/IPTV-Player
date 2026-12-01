@@ -30268,7 +30268,7 @@
     "id": "iptv-org-5424",
     "name": "Hlektra TV (1080p)",
     "genre": "Entertainment",
-    "stream_url": "https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
+    "stream_url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/sbgWQEo.jpg",
     "poster": "",
@@ -36988,7 +36988,7 @@
     "id": "iptv-org-6617",
     "name": "Love Nature 4K (2160p) [Geo-blocked]",
     "genre": "Lifestyle",
-    "stream_url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
+    "stream_url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://ranacabletv.alwaysdata.net/oxoo/uploads/tv_image/sm/love-nature.png",
     "poster": "https://ranacabletv.alwaysdata.net/oxoo/uploads/tv_image/love-nature.png",
@@ -47976,7 +47976,7 @@
     "id": "iptv-org-9105",
     "name": "RA Television (720p)",
     "genre": "Entertainment",
-    "stream_url": "https://lbgo.bozztv.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+    "stream_url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/dDg3jbh.jpeg",
     "poster": "",
@@ -95826,7 +95826,7 @@
     "name": "Aradana TV (576p)",
     "genre": "Entertainment",
     "country": "India",
-    "stream_url": "https://cdn-1.pishow.tv/live/961/master.m3u8",
+    "stream_url": "https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
     "stream_from": "hls",
     "thumbnail": "https://ranacabletv.alwaysdata.net/oxoo/uploads/tv_image/sm/aradana-tv.png",
     "poster": "https://ranacabletv.alwaysdata.net/oxoo/uploads/tv_image/aradana-tv.png",
@@ -100345,7 +100345,7 @@
     "name": "A&E Latin America Brazil (720p)",
     "genre": "Entertainment",
     "country": "United States",
-    "stream_url": "http://170.83.16.50/AeE/index.m3u8",
+    "stream_url": "http://79.127.238.228:14551",
     "stream_from": "hls",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
     "poster": ""
@@ -113001,7 +113001,7 @@
     "name": "Garshom TV (360p) [Not 24/7]",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://og2qd3aal7an-hls-live.5centscdn.com/garshomtv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+    "stream_url": "https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/KnbwUyb.png",
     "poster": ""
@@ -113621,7 +113621,7 @@
     "name": "GOD TV (576p)",
     "genre": "Religious",
     "country": "Pakistan",
-    "stream_url": "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/hW4g2oe.png",
     "poster": ""
@@ -118241,7 +118241,7 @@
     "name": "Love Nature HD (1080p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
+    "stream_url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://ranacabletv.alwaysdata.net/oxoo/uploads/tv_image/sm/love-nature.png",
     "poster": "https://ranacabletv.alwaysdata.net/oxoo/uploads/tv_image/love-nature.png",
@@ -132725,7 +132725,7 @@
     "name": "Show Turk (1080p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8",
+    "stream_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/fdZpGDj.png",
     "poster": ""
@@ -144779,7 +144779,7 @@
     "name": "Caracol Internacional (1080p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "http://167.249.23.102:8000/play/a0ax/index.m3u8",
+    "stream_url": "http://45.5.117.57:8200/play/a0e9/index.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/h7LWbt5.png",
     "poster": ""
@@ -151157,7 +151157,7 @@
     "name": "ERT Cosmos Cyprus (1080p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8",
+    "stream_url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
     "stream_from": "hls",
     "thumbnail": "https://www.ert.gr/wp-content/uploads/2026/05/ert-cosmos-cyprus.svg",
     "poster": ""
@@ -157947,7 +157947,7 @@
     "name": "Nanaksar Live (720p)",
     "genre": "Entertainment",
     "country": "India",
-    "stream_url": "https://mumt01.tangotv.in/O5aw8Zn3NANAKSARLIVE/index.m3u8",
+    "stream_url": "https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://papaji.freetvindia.com/media/Nanasar_live.png",
     "poster": ""
@@ -170767,7 +170767,7 @@
     "name": "Republic Bharat (576p)",
     "genre": "News",
     "country": "India",
-    "stream_url": "http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass",
+    "stream_url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540",
     "poster": ""
@@ -173330,6 +173330,556 @@
     "stream_url": "https://stmv.webtvninjas.com.br/rodney5548/rodney5548/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://raw.githubusercontent.com/iptv-org/iptv/master/logos/tvespritadoparanbrasil.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157508_0",
+    "name": "BRK News (576p)",
+    "genre": "News",
+    "country": "India",
+    "stream_url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brk-news.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157545_1",
+    "name": "Hindu Dharmam (576p)",
+    "genre": "Religious",
+    "country": "India",
+    "stream_url": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157546_2",
+    "name": "Hosanna TV Hindi",
+    "genre": "Entertainment",
+    "country": "India",
+    "stream_url": "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/VYorU1L.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157548_3",
+    "name": "Ishwar Bhakti TV (576p)",
+    "genre": "Entertainment",
+    "country": "India",
+    "stream_url": "https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHWAR_TV/images/LOGO_HD/image.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157548_4",
+    "name": "Janta TV (576p)",
+    "genre": "Entertainment",
+    "country": "India",
+    "stream_url": "https://fta.ektv.in/live/106/106_0.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157569_5",
+    "name": "Nattuvartha (1080p)",
+    "genre": "Entertainment",
+    "country": "India",
+    "stream_url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157577_6",
+    "name": "NK TV Bangla (576p)",
+    "genre": "Entertainment",
+    "country": "India",
+    "stream_url": "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://www.nktvbangla.com/wp-content/uploads/2023/09/WhatsApp-Image-2023-09-12-at-2.59.18-PM.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_in_1796157604_7",
+    "name": "Shekinah TV (576p)",
+    "genre": "Entertainment",
+    "country": "India",
+    "stream_url": "https://cdn.pishow.tv/ott/live/447/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://jiotvimages.cdn.jio.com/dare_images/images/Shekinah.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157615_8",
+    "name": "4 Fun TV (288p) [Not 24/7]",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/rI1wo2l.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157640_9",
+    "name": "ABC News Live 3 (1080p)",
+    "genre": "News",
+    "country": "United States",
+    "stream_url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157640_10",
+    "name": "ABC News Live 4 (1080p)",
+    "genre": "News",
+    "country": "United States",
+    "stream_url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157640_11",
+    "name": "ABC News Live 5 (1080p)",
+    "genre": "News",
+    "country": "United States",
+    "stream_url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157650_12",
+    "name": "Alba Carolina TV (1080p)",
+    "genre": "Entertainment",
+    "country": "Turkey",
+    "stream_url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/RyOsV0g.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157650_13",
+    "name": "Amenuveve TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/dnnwFvd.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157654_14",
+    "name": "Ardeal TV",
+    "genre": "Entertainment",
+    "country": "Germany",
+    "stream_url": "https://kick.n4ri.xyz/ardealtv/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/5XwtFKd.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157655_15",
+    "name": "ART (Greece) (480p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/mNeLu04.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157663_16",
+    "name": "beIN Sports 1 France (720p)",
+    "genre": "Sports",
+    "country": "France",
+    "stream_url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/Vtk2cGI.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157685_17",
+    "name": "Canal+ (1080p)",
+    "genre": "Entertainment",
+    "country": "Pakistan",
+    "stream_url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/5HcyMnW.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157685_18",
+    "name": "Canal+ Golf",
+    "genre": "Entertainment",
+    "country": "France",
+    "stream_url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
+    "stream_from": "hls",
+    "thumbnail": "https://www.canalplus.at/media/spthn43t/bild.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157706_19",
+    "name": "CNNj (1080p)",
+    "genre": "News",
+    "country": "United States",
+    "stream_url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/Ft6wEdO.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157706_20",
+    "name": "Crime + Investigation (Romania)",
+    "genre": "Documentary",
+    "country": "International",
+    "stream_url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157706_21",
+    "name": "Daabaaru TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://tv.daabaaru.bj/hls/live.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/G4niWUp.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157715_22",
+    "name": "Diema Sport (1080p)",
+    "genre": "Sports",
+    "country": "Turkey",
+    "stream_url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/NFsWTVp.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157765_23",
+    "name": "Euro TV (Greece) (480p)",
+    "genre": "Entertainment",
+    "country": "Turkey",
+    "stream_url": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157773_24",
+    "name": "Food Network (Romania) (576i)",
+    "genre": "Entertainment",
+    "country": "United States",
+    "stream_url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157788_25",
+    "name": "Gorj TV (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://gorjtv.ro/wp-content/uploads/2017/05/logo-site-gorjtv.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157792_26",
+    "name": "HGTV (Germany)",
+    "genre": "Entertainment",
+    "country": "United States",
+    "stream_url": "http://46.244.99.71:8181/stream/18/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157793_27",
+    "name": "Hir TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/xmIUDRN.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157803_28",
+    "name": "ITN (576p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "Germany",
+    "stream_url": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/NLu3guG.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157805_29",
+    "name": "Kaback TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://broadlio.com/hls/tv/kaback-tv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/oIe98p4.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157808_30",
+    "name": "Kanal 0",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://old.rn-tv.com/k0/stream.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/mycxET5.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157809_31",
+    "name": "Kayi TV (1080p)",
+    "genre": "Entertainment",
+    "country": "United Kingdom",
+    "stream_url": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://www.kayitv.tv/assets/kayi-tv-logo.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157809_32",
+    "name": "KBS TV (1080p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "South Korea",
+    "stream_url": "https://kbstv.co.ug/live/abr/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/yOBbuCg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157824_33",
+    "name": "Live 7 TV (720p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/1VIWMNy.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157824_34",
+    "name": "Lost Cartoon Treasures (480p)",
+    "genre": "Kids",
+    "country": "International",
+    "stream_url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.pinimg.com/736x/41/f3/c6/41f3c632996b12777ba949ca96837d21.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157859_35",
+    "name": "Moj TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://mojhls.wns.live/hls/stream.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157933_36",
+    "name": "PanerexTV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157941_37",
+    "name": "Primired (1080p) [Not 24/7]",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://primired.vercel.app/imgs/primired-logo.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157988_38",
+    "name": "Salajeanul INFO (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/IoSqOH7.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796157998_39",
+    "name": "Show TV (1080p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "Turkey",
+    "stream_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/1l7SCCu.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158000_40",
+    "name": "Sirasa TV (576p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "Germany",
+    "stream_url": "https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158028_41",
+    "name": "Sky Sports News (Ireland) (720p)",
+    "genre": "News",
+    "country": "United Kingdom",
+    "stream_url": "http://92.118.39.47:8081/skyarena/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158073_42",
+    "name": "TL+ (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://tlmas.elektamedia.com/assets/imgs/logo.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158074_43",
+    "name": "TNL TV (576p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "Germany",
+    "stream_url": "https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/UWsxPJK.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158084_44",
+    "name": "Toon Time (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158100_45",
+    "name": "TV7 Kharkiv (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158119_46",
+    "name": "TV Derana (576p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "Germany",
+    "stream_url": "https://str001.peotv.lk/ndrm/live/derana/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/vToOI2s.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158120_47",
+    "name": "TV Shumen",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://109.104.223.124/hls/stream1.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158132_48",
+    "name": "Vantage Base (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://hls.lulzy.eu/vbase_1080/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://vantagetv.eu/vantage_base.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158154_49",
+    "name": "Workpoint TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/zq6Xshf.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158154_50",
+    "name": "WOX TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://www.woxtv.net/senal/woxtv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1796158154_51",
+    "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+    "genre": "Entertainment",
+    "country": "Bangladesh",
+    "stream_url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+    "poster": ""
+  },
+  {
+    "id": "rej_59950_1796158171_52",
+    "name": "Inedita TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://edge.enhdtv.com/inedita/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ineditatv.png",
+    "poster": ""
+  },
+  {
+    "id": "rej_60711_1796158172_53",
+    "name": "DAZN 1",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://90.170.214.40:9700/stream/movistar/somos/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://raw.githubusercontent.com/iptv-org/iptv/master/logos/dazn1.png",
+    "poster": ""
+  },
+  {
+    "id": "rej_60712_1796158172_54",
+    "name": "LIGA DE CAMPEONES",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://90.170.214.40:9700/stream/movistar/dark/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ligadecampeones.png",
     "poster": ""
   }
 ]
