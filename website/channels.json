@@ -15776,7 +15776,7 @@
     "id": "iptv-org-2765",
     "name": "Canal 4 Catalunya (1080p)",
     "genre": "Entertainment",
-    "stream_url": "https://limited35.todostreaming.es/live/mitjans-livestream.m3u8",
+    "stream_url": "https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/tQh8C3s.png",
     "poster": "",
@@ -15826,7 +15826,7 @@
     "id": "iptv-org-2767",
     "name": "Canal 4 Mallorca (1080p)",
     "genre": "Entertainment",
-    "stream_url": "https://limited35.todostreaming.es/live/mitjans-livestream1.m3u8",
+    "stream_url": "https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/tQh8C3s.png",
     "poster": "",
@@ -27698,7 +27698,7 @@
     "id": "iptv-org-4937",
     "name": "FXX (1080p)",
     "genre": "Entertainment",
-    "stream_url": "https://sra72yz.s.gy/FXX_CANADA",
+    "stream_url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0",
     "stream_from": "hls",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
     "poster": "",
@@ -43960,7 +43960,7 @@
     "id": "iptv-org-7992",
     "name": "Okhota i rybalka (576p)",
     "genre": "Lifestyle",
-    "stream_url": "http://stream.mcquack.net/155/index.m3u8",
+    "stream_url": "http://185.121.1.163:8083/OhotaRybalka/index.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/nZwBaeW.png",
     "poster": "",
@@ -106549,7 +106549,7 @@
     "name": "Carousel (1080p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "http://s7.merlive.am/Karusel/index.m3u8",
+    "stream_url": "https://stream.russian-tv.com/stream?channel=karusel",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/4wmnx1W.png",
     "poster": ""
@@ -118553,7 +118553,7 @@
     "name": "Majestad Television (720p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8",
+    "stream_url": "https://revo2.discovr.now/majestadtv.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/d1GWRnm.png",
     "poster": ""
@@ -119731,7 +119731,7 @@
     "name": "Molahits TV (720p)",
     "genre": "Music",
     "country": "International",
-    "stream_url": "http://ventdelnord.tv:8080/mola/directe.m3u8",
+    "stream_url": "https://ventdelnord.tv:8080/mola/directe.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/FYcLtqT.png",
     "poster": ""
@@ -152387,7 +152387,7 @@
     "name": "Raizal TV (1080p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "http://200.122.223.13:55000/play/raizal-tv-ses-6/index.m3u8",
+    "stream_url": "http://190.60.41.52:25000/play/a03f/index.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/qWNSxq8.png",
     "poster": ""
@@ -159157,7 +159157,7 @@
     "name": "Disney XD (United States) (1080p)",
     "genre": "Kids",
     "country": "International",
-    "stream_url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
+    "stream_url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
     "stream_from": "hls",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
     "poster": ""
@@ -163667,7 +163667,7 @@
     "name": "SciFi",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "http://192.99.186.30/stream/250/index.m3u8",
+    "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
     "poster": ""
@@ -166337,7 +166337,7 @@
     "name": "Bom Cine (576p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8",
+    "stream_url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png",
     "poster": ""
@@ -166787,7 +166787,7 @@
     "name": "Squirrel (576p)",
     "genre": "Entertainment",
     "country": "International",
-    "stream_url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8",
+    "stream_url": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://i.imgur.com/9y8VcBr.png",
     "poster": ""
@@ -177270,6 +177270,726 @@
     "stream_url": "https://tufsney.cloud/live/masem.m3u8",
     "stream_from": "hls",
     "thumbnail": "https://raw.githubusercontent.com/iptv-org/iptv/master/logos/masemtvgh.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016263_0",
+    "name": "4Y",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=293545",
+    "stream_from": "hls",
+    "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016289_1",
+    "name": "Alzarga TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/aMxID9Q.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016289_2",
+    "name": "AMC Europe Ukraine",
+    "genre": "Movies",
+    "country": "United Kingdom",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=293286",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016300_3",
+    "name": "ATV Colombia",
+    "genre": "Entertainment",
+    "country": "Turkey",
+    "stream_url": "https://movil.ejeserver.com/live/atvcol.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/C4KVCRp.jpeg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016306_4",
+    "name": "AVI (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a05j/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://zplay.cl/LogosV2/AVI_NEW.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016317_5",
+    "name": "Bayon TV (1080p)",
+    "genre": "Entertainment",
+    "country": "Bangladesh",
+    "stream_url": "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/Gry2KEN.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016319_6",
+    "name": "Beyaz TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/uykIdML.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016341_7",
+    "name": "BTV News (1080p)",
+    "genre": "News",
+    "country": "Bangladesh",
+    "stream_url": "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/sUHiRj3.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016345_8",
+    "name": "Canal C (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/0ff3XdX.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016346_9",
+    "name": "Canal Cartagena (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://edge.teveo.net/live/AeABZ8RuZMgANNctBwFHTmmkz-S1iw7OR8vjN8_sLs6rY0NNJ4IBRBcHqXbiMICuHVQBMuAXmnuHkdwJT8Z4lkjMI6rXEuefPfFSAxl80xK2Eo5ALA/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/1GSOBQO.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016381_10",
+    "name": "Cristiaccion Plus (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/bfVfNsw.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016381_11",
+    "name": "Curiquingue TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://live.teve.pro/live/oscar-martinez/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/oukGx28.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016414_12",
+    "name": "Echorouk News (1080p)",
+    "genre": "News",
+    "country": "International",
+    "stream_url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/TNtjYcw.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016415_13",
+    "name": "El Sol Network TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/TIH3zlP.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016416_14",
+    "name": "ElCanal.co (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/gSZcZO5.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016416_15",
+    "name": "English Club TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/9FMvaRK.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016450_16",
+    "name": "FXM (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30",
+    "stream_from": "hls",
+    "thumbnail": "https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016451_17",
+    "name": "FYI (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/PggQk7F.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016451_18",
+    "name": "Galaxy TV (Nigeria) (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://www.galaxytvonline.com/hls/flip/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/BV0JuyX.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016451_19",
+    "name": "Galaxy TV (Uganda) (720p) [Not 24/7]",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/P5OABe5.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016458_20",
+    "name": "Gulli Girl (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://flussonic.linkintel.ru/gulli_girl/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/lbViDuC.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016460_21",
+    "name": "Horizons Wild (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a05m/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016460_22",
+    "name": "Huelva TV (1080p)",
+    "genre": "Entertainment",
+    "country": "Turkey",
+    "stream_url": "https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/hEnpvKj.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016473_23",
+    "name": "Kameme TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://kamemetv.co.ke/hls/ktv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/z0yttDX.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016491_24",
+    "name": "Kinoteatr (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/emH1BgC.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016510_25",
+    "name": "M6 International",
+    "genre": "Entertainment",
+    "country": "France",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=356133",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/67KIo8a.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_26",
+    "name": "Mel Radio TV (720p)",
+    "genre": "Music",
+    "country": "International",
+    "stream_url": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/uu8Clh2.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_27",
+    "name": "Memorias del Corazon (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a051/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/sVLDzzM.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_28",
+    "name": "Memorias TV Classic (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a050/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/tLTQLnv.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_29",
+    "name": "Memorias TV Film (1080p)",
+    "genre": "Movies",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a052/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/vNfjW6Y.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_30",
+    "name": "Memorias TV Series (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a053/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/ohCSMhY.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_31",
+    "name": "Memorias TV Toons (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a054/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/2fiiNCz.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_32",
+    "name": "Memorias TV Tropical (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://190.60.41.52:25000/play/a055/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/Y9GFDcV.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016543_33",
+    "name": "MGG TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/TFXXcIB.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016545_34",
+    "name": "Milenium Tvi (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/5aj9LXp.jpeg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016545_35",
+    "name": "Milliy (480p) [Not 24/7]",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://milliy.tv/hls/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/v4FBm26.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016564_36",
+    "name": "Nashe Novoe Kino (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/IOxIsPj.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016610_37",
+    "name": "Nick Jr. (Israel)",
+    "genre": "Kids",
+    "country": "International",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=260738",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/KT4tdQs.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016610_38",
+    "name": "Nickelodeon (Israel)",
+    "genre": "Kids",
+    "country": "International",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=260737",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/E84jnP8.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016619_39",
+    "name": "OcioNews TV (1080p)",
+    "genre": "News",
+    "country": "International",
+    "stream_url": "https://stream.ocionews.com/ocionews/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016619_40",
+    "name": "Oizmendi Telebista",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://zuzenean.oizmendi.eus/hls/z.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/qEJsVal.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016620_41",
+    "name": "Onda Madrid (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://live.telemadrid.cross-media.es/6389769037112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY5MDM3MTEyIn0.mSEPQICNIKBAWWzolDpDk6cERGe7k93rkqQunSc6cG4/playlist-hls.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/Q1YwYsR.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016627_42",
+    "name": "Pirineus TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/8b5znGY.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016635_43",
+    "name": "Punto Rojo Radio (1080p)",
+    "genre": "Music",
+    "country": "International",
+    "stream_url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/x98pulH.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016640_44",
+    "name": "Radio Alegria 98.5 FM",
+    "genre": "Music",
+    "country": "International",
+    "stream_url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/N00aS3x.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016641_45",
+    "name": "Radionica (720p)",
+    "genre": "Music",
+    "country": "Bangladesh",
+    "stream_url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/fMThEZ2.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016657_46",
+    "name": "Rioni TV 2 (1080p)",
+    "genre": "Entertainment",
+    "country": "United Kingdom",
+    "stream_url": "https://video.rionitv.com/hls/live2/rioni2.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/ogMqmth.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016702_47",
+    "name": "Ryzhiy (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://31.148.48.15/Rizhiy/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/acrU2IE.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016705_48",
+    "name": "Salsa Latina FM (720p)",
+    "genre": "Music",
+    "country": "International",
+    "stream_url": "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/uDJPCju.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016719_49",
+    "name": "Satel Canal 4",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://server.asilivehd.com/live/canal4tv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/DCBjzd6.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016758_50",
+    "name": "Sonovision (614p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/W5eOKif.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016786_51",
+    "name": "TeenNick (Israel)",
+    "genre": "Kids",
+    "country": "International",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=812449",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016786_52",
+    "name": "TeenNick (Poland) (1080p)",
+    "genre": "Kids",
+    "country": "International",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=689741",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016791_53",
+    "name": "TeleAndes (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/0kZrwD3.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016791_54",
+    "name": "Telebolivar (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/dYhnVoV.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016791_55",
+    "name": "Telemadrid INT (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TeleMadrid_INT_Logo.jpg/960px-TeleMadrid_INT_Logo.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016791_56",
+    "name": "Telemotril (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/4nspLHb.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016791_57",
+    "name": "Telepetroleo (720p)",
+    "genre": "Entertainment",
+    "country": "Japan",
+    "stream_url": "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/lvlzOCs.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016797_58",
+    "name": "TeleSucre (1080p)",
+    "genre": "Entertainment",
+    "country": "France",
+    "stream_url": "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/ho52xUP.jpeg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016805_59",
+    "name": "ThePOINT (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/68I7TWw.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016807_60",
+    "name": "Timeless Dizi Channel (Russia)",
+    "genre": "Entertainment",
+    "country": "Russia",
+    "stream_url": "https://allinonereborn2.online/xc/index.php?id=293310",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/s3Sqd4L.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016816_61",
+    "name": "Trabzon Buyuksehir Belediyesi TV",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://tbbweb.tv/img/logo.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016842_62",
+    "name": "TV Ipiales (720p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://server.asilivehd.com/live/tvipiale.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/ONkLzdn.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016842_63",
+    "name": "TVG Infantil (1080p)",
+    "genre": "Entertainment",
+    "country": "Bangladesh",
+    "stream_url": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/brsE5Ow.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016842_64",
+    "name": "TVN Global",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/1TcZUzH.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016843_65",
+    "name": "UCSG TV (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://webcato.laouy.win/canal/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/ligysaM.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016855_66",
+    "name": "UTV (Ecuador) (1080p) [Geo-blocked]",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://streaming.utn.edu.ec/hls/canal1.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/KcdrOFh.jpg",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016855_67",
+    "name": "V gostyakh u skazki (576p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/jNJkLHl.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016858_68",
+    "name": "Ventdelnord TV (480p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://ventdelnord.tv:8080/hls/directe.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/6sUkVOd.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016858_69",
+    "name": "Veo Television",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://movil.ejeserver.com/live/veotv.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/9tZae88.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016878_70",
+    "name": "VTV Plus (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "http://186.33.57.100:8000/play/a1st/index.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/nlHDv90.png",
+    "poster": ""
+  },
+  {
+    "id": "iptv_global_1797016882_71",
+    "name": "Xaloa Telebista (1080p)",
+    "genre": "Entertainment",
+    "country": "International",
+    "stream_url": "https://streaming.mediacast.pro/live/xaloa/playlist.m3u8",
+    "stream_from": "hls",
+    "thumbnail": "https://i.imgur.com/buitZQD.png",
     "poster": ""
   }
 ]
